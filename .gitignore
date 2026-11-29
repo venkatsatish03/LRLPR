@@ -11,3 +11,5 @@ backend/weights/
 frontend/.next/
 backend/uploads/
 uploads/
+backend/.easyocr/
+backend/.ultralytics/

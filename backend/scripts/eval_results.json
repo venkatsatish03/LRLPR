@@ -1,0 +1,147 @@
+[
+  {
+    "gt": "MH40AAC0396",
+    "is_low_res": true,
+    "q_score": 948.7796454439557,
+    "base": {
+      "text": "MHAOAACD3968",
+      "match": false,
+      "cer": 0.36363636363636365,
+      "t": 145.3171000466682
+    },
+    "ungated": {
+      "text": "MHAMECD3968",
+      "match": false,
+      "cer": 0.5454545454545454,
+      "t": 599.7156999655999
+    },
+    "gated": {
+      "text": "MHAMECD3968",
+      "match": false,
+      "cer": 0.5454545454545454,
+      "t": 599.7156999655999
+    },
+    "proposed": {
+      "text": "MH4MEC0396",
+      "match": false,
+      "cer": 0.2727272727272727,
+      "t": 601.9180999719538
+    }
+  },
+  {
+    "gt": "DL7C0193",
+    "is_low_res": true,
+    "q_score": 3495.192350152136,
+    "base": {
+      "text": "DL7C01939",
+      "match": false,
+      "cer": 0.125,
+      "t": 98.12169999349862
+    },
+    "ungated": {
+      "text": "DL7C01939",
+      "match": false,
+      "cer": 0.125,
+      "t": 619.0441000508144
+    },
+    "gated": {
+      "text": "DL7C01939",
+      "match": false,
+      "cer": 0.125,
+      "t": 619.0441000508144
+    },
+    "proposed": {
+      "text": "DL7C0193",
+      "match": true,
+      "cer": 0.0,
+      "t": 620.6270000548102
+    }
+  },
+  {
+    "gt": "FS9T99",
+    "is_low_res": true,
+    "q_score": 63.46195673016241,
+    "base": {
+      "text": "FS9T99",
+      "match": true,
+      "cer": 0.0,
+      "t": 338.62220001174137
+    },
+    "ungated": {
+      "text": "0Q",
+      "match": false,
+      "cer": 1.0,
+      "t": 3759.6746999770403
+    },
+    "gated": {
+      "text": "0Q",
+      "match": false,
+      "cer": 1.0,
+      "t": 3759.6746999770403
+    },
+    "proposed": {
+      "text": "0Q",
+      "match": false,
+      "cer": 1.0,
+      "t": 3759.7196999704465
+    }
+  },
+  {
+    "gt": "DL7C0193",
+    "is_low_res": true,
+    "q_score": 3495.192350152136,
+    "base": {
+      "text": "DL7C01939",
+      "match": false,
+      "cer": 0.125,
+      "t": 87.14150002924725
+    },
+    "ungated": {
+      "text": "DL7C01939",
+      "match": false,
+      "cer": 0.125,
+      "t": 553.9712000172585
+    },
+    "gated": {
+      "text": "DL7C01939",
+      "match": false,
+      "cer": 0.125,
+      "t": 553.9712000172585
+    },
+    "proposed": {
+      "text": "DL7C0193",
+      "match": true,
+      "cer": 0.0,
+      "t": 555.0528000458144
+    }
+  },
+  {
+    "gt": "AP49CH1116",
+    "is_low_res": true,
+    "q_score": 5502.9583325788435,
+    "base": {
+      "text": "APA9CH1116",
+      "match": false,
+      "cer": 0.1,
+      "t": 77.6237000245601
+    },
+    "ungated": {
+      "text": "APO9CH1T1G",
+      "match": false,
+      "cer": 0.3,
+      "t": 535.6851000105962
+    },
+    "gated": {
+      "text": "APO9CH1T1G",
+      "match": false,
+      "cer": 0.3,
+      "t": 535.6851000105962
+    },
+    "proposed": {
+      "text": "AP09CH1716",
+      "match": false,
+      "cer": 0.2,
+      "t": 537.2014000313357
+    }
+  }
+]

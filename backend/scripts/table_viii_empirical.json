@@ -1,0 +1,34 @@
+{
+  "base": {
+    "name": "YOLOv8n + EasyOCR (Baseline)",
+    "overall_match_pct": 6.7,
+    "degraded_match_pct": 9.1,
+    "avg_latency_ms": 462.2,
+    "sharp_latency_ms": 673.7,
+    "degraded_latency_ms": 96.8
+  },
+  "ungated": {
+    "name": "YOLOv8n + Classical Enh. + EasyOCR",
+    "overall_match_pct": 0.0,
+    "degraded_match_pct": 0.0,
+    "avg_latency_ms": 4561.4,
+    "sharp_latency_ms": 6828.1,
+    "degraded_latency_ms": 646.1
+  },
+  "gated_raw": {
+    "name": "Gated Enhancement + EasyOCR (Raw)",
+    "overall_match_pct": 3.3,
+    "degraded_match_pct": 0.0,
+    "avg_latency_ms": 663.6,
+    "sharp_latency_ms": 673.7,
+    "degraded_latency_ms": 646.1
+  },
+  "proposed": {
+    "name": "Proposed (Gated Enh. + Syntax Validation)",
+    "overall_match_pct": 70.0,
+    "degraded_match_pct": 18.2,
+    "avg_latency_ms": 667.1,
+    "sharp_latency_ms": 678.0,
+    "degraded_latency_ms": 648.3
+  }
+}
